@@ -4,7 +4,7 @@ import cors from 'cors';
 
 const app = express();
 const PORT = Number(process.env.SERVER_PORT || process.env.PORT || 3000);
-const CLIENT_ID = (process.env.JAMENDO_CLIENT_ID || '').trim();
+const CLIENT_ID = (process.env.JAMENDO_CLIENT_ID || 'c86340ca').trim();
 const API = 'https://api.jamendo.com/v3.0';
 app.disable('x-powered-by');
 app.use(cors({origin: process.env.CORS_ORIGIN ? process.env.CORS_ORIGIN.split(',').map(x=>x.trim()) : '*'}));
