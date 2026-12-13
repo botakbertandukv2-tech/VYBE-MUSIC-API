@@ -1,0 +1,14 @@
+{
+  "name": "vybe-music-api",
+  "version": "2.0.1",
+  "private": true,
+  "type": "module",
+  "description": "VYBE MUSIC 2.0 Jamendo API backend",
+  "engines": { "node": ">=22 <25" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
