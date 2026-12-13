@@ -46,7 +46,7 @@ function track(t) { return {id:String(t.id),name:t.name,artist_name:t.artist_nam
 app.get('/api/stream/:id', async (req,res)=>{
   if (!requireClientId(res)) return;
   const id=String(req.params.id);
-  if (!/^\\d+$/.test(id)) return res.status(400).json({error:'Track ID tidak valid.'});
+  if (!/^\d+$/.test(id)) return res.status(400).json({error:'Track ID tidak valid.'});
   try {
     const u=new URL(`${API}/tracks/file/`);
     u.search=new URLSearchParams({client_id:CLIENT_ID,id,audioformat:'mp32',action:'stream'}).toString();
